@@ -1,0 +1,41 @@
+{
+  "version": "3.0.0.0",
+  "bundleHash": "xpoqKuuaTtLd2ELB2Q1THhNNZGMjdzua1xyME75hNrs",
+  "addedAssemblyNames": [],
+  "discardedAssemblyNames": [],
+  "discardedAssemblyReplacements": {},
+  "assembliesJitInfo": {
+    "Agent_Input.92H7g2MBEbN1BqQPv1xauyH3": {
+      "createdAt": "2026-08-12T19:13:56.367964+05:30",
+      "providerName": "CustomEntities",
+      "rootNamespace": "UiPath.System.Activities.ViewModels.SWEntities.Agent_Input.Bundle",
+      "typeNames": [
+        "Agent_Input"
+      ]
+    },
+    "Agent_Output.2TS9H1ogk1L1OseAe24z9xu3": {
+      "createdAt": "2026-08-12T19:13:57.0961922+05:30",
+      "providerName": "CustomEntities",
+      "rootNamespace": "UiPath.System.Activities.ViewModels.SWEntities.Agent_Output.Bundle",
+      "typeNames": [
+        "Agent_Output"
+      ]
+    },
+    "Agent_content_agent_.nRzVW2wE4oK1AHfyW3VrFLl1": {
+      "createdAt": "2026-08-12T19:14:10.7925063+05:30",
+      "providerName": "CustomEntities",
+      "rootNamespace": "UiPath.System.Activities.ViewModels.SWEntities.Agent_content_agent_json_Input.Bundle",
+      "typeNames": [
+        "Agent_content_agent_json_Input"
+      ]
+    },
+    "Agent_content_agent_.h6OS9vCGiJ1lVrj247qnF91": {
+      "createdAt": "2026-08-12T19:14:10.9474506+05:30",
+      "providerName": "CustomEntities",
+      "rootNamespace": "UiPath.System.Activities.ViewModels.SWEntities.Agent_content_agent_json_Output.Bundle",
+      "typeNames": [
+        "Agent_content_agent_json_Output"
+      ]
+    }
+  }
+}

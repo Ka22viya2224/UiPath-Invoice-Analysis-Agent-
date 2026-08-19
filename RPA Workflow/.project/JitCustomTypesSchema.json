@@ -1,0 +1,281 @@
+{
+  "ExportedBy": "StudioWeb",
+  "BundleHash": "xpoqKuuaTtLd2ELB2Q1THhNNZGMjdzua1xyME75hNrs",
+  "Version": "1.0.0.0",
+  "JitAssemblyCompilerCommands": [
+    {
+      "ProviderName": "CustomEntities",
+      "BundleOptions": {
+        "EntitiesBundle": {
+          "Types": {
+            "Agent_Input": {
+              "Name": "Agent_Input",
+              "Properties": [
+                {
+                  "Name": "invoice_file",
+                  "Type": {
+                    "ClrType": "UiPath.Platform.ResourceHandling.IResource, UiPath.Platform"
+                  },
+                  "Attributes": {
+                    "Values": [
+                      {
+                        "Type": {
+                          "ClrType": "Newtonsoft.Json.JsonPropertyAttribute, Newtonsoft.Json"
+                        },
+                        "ConstructorArguments": [
+                          {
+                            "Value": "\"invoice_file\"",
+                            "Type": {
+                              "ClrType": "System.String, System.Private.CoreLib"
+                            }
+                          }
+                        ],
+                        "NamedArguments": []
+                      },
+                      {
+                        "Type": {
+                          "ClrType": "System.ComponentModel.DisplayNameAttribute, System.ComponentModel.Primitives"
+                        },
+                        "ConstructorArguments": [
+                          {
+                            "Value": "\"invoice_file\"",
+                            "Type": {
+                              "ClrType": "System.String, System.Private.CoreLib"
+                            }
+                          }
+                        ],
+                        "NamedArguments": []
+                      },
+                      {
+                        "Type": {
+                          "ClrType": "System.ComponentModel.DataAnnotations.RequiredAttribute, System.ComponentModel.Annotations"
+                        },
+                        "ConstructorArguments": [],
+                        "NamedArguments": []
+                      }
+                    ]
+                  }
+                }
+              ],
+              "Values": [],
+              "BaseType": null
+            }
+          },
+          "Metadata": {
+            "UniqueAssemblyIdentityId": "cefcb5f6-a041-4890-a8fa-c8b24f56c899"
+          },
+          "Version": 1
+        },
+        "Hash": "NsrKtBJc/ZWnVTP3g2bCcl05+oAHPRGP2TEPkklct2Q=",
+        "BundleName": "Agent_Input"
+      },
+      "EntityAssemblyKey": {
+        "Name": "UiPath.System.Activities.ViewModels.SWEntities.Agent_Input",
+        "Hash": "TnNyS3RCSmMvWlduVlRQM2cyYkNjbDA1K29BSFBSR1AyVEVQa2tsY3QyUT0",
+        "AssemblyName": "Agent_Input.92H7g2MBEbN1BqQPv1xauyH3"
+      }
+    },
+    {
+      "ProviderName": "CustomEntities",
+      "BundleOptions": {
+        "EntitiesBundle": {
+          "Types": {
+            "Agent_Output": {
+              "Name": "Agent_Output",
+              "Properties": [
+                {
+                  "Name": "content",
+                  "Type": {
+                    "ClrType": "System.String, System.Private.CoreLib"
+                  },
+                  "Attributes": {
+                    "Values": [
+                      {
+                        "Type": {
+                          "ClrType": "Newtonsoft.Json.JsonPropertyAttribute, Newtonsoft.Json"
+                        },
+                        "ConstructorArguments": [
+                          {
+                            "Value": "\"content\"",
+                            "Type": {
+                              "ClrType": "System.String, System.Private.CoreLib"
+                            }
+                          }
+                        ],
+                        "NamedArguments": []
+                      },
+                      {
+                        "Type": {
+                          "ClrType": "System.ComponentModel.DisplayNameAttribute, System.ComponentModel.Primitives"
+                        },
+                        "ConstructorArguments": [
+                          {
+                            "Value": "\"content\"",
+                            "Type": {
+                              "ClrType": "System.String, System.Private.CoreLib"
+                            }
+                          }
+                        ],
+                        "NamedArguments": []
+                      }
+                    ]
+                  }
+                }
+              ],
+              "Values": [],
+              "BaseType": null
+            }
+          },
+          "Metadata": {
+            "UniqueAssemblyIdentityId": "3cfc97fa-0155-4214-9861-18a5113ac75a"
+          },
+          "Version": 1
+        },
+        "Hash": "JSOZKZTtDrJB/Rk/PSsBOGthFgRTbww4Eeg7JEgW+N8=",
+        "BundleName": "Agent_Output"
+      },
+      "EntityAssemblyKey": {
+        "Name": "UiPath.System.Activities.ViewModels.SWEntities.Agent_Output",
+        "Hash": "SlNPWktaVHREckpCL1JrL1BTc0JPR3RoRmdSVGJ3dzRFZWc3SkVnVytOOD0",
+        "AssemblyName": "Agent_Output.2TS9H1ogk1L1OseAe24z9xu3"
+      }
+    },
+    {
+      "ProviderName": "CustomEntities",
+      "BundleOptions": {
+        "EntitiesBundle": {
+          "Types": {
+            "Agent_content_agent_json_Input": {
+              "Name": "Agent_content_agent_json_Input",
+              "Properties": [
+                {
+                  "Name": "invoice_file",
+                  "Type": {
+                    "ClrType": "UiPath.Platform.ResourceHandling.IResource, UiPath.Platform"
+                  },
+                  "Attributes": {
+                    "Values": [
+                      {
+                        "Type": {
+                          "ClrType": "Newtonsoft.Json.JsonPropertyAttribute, Newtonsoft.Json"
+                        },
+                        "ConstructorArguments": [
+                          {
+                            "Value": "\"invoice_file\"",
+                            "Type": {
+                              "ClrType": "System.String, System.Private.CoreLib"
+                            }
+                          }
+                        ],
+                        "NamedArguments": []
+                      },
+                      {
+                        "Type": {
+                          "ClrType": "System.ComponentModel.DisplayNameAttribute, System.ComponentModel.Primitives"
+                        },
+                        "ConstructorArguments": [
+                          {
+                            "Value": "\"invoice_file\"",
+                            "Type": {
+                              "ClrType": "System.String, System.Private.CoreLib"
+                            }
+                          }
+                        ],
+                        "NamedArguments": []
+                      },
+                      {
+                        "Type": {
+                          "ClrType": "System.ComponentModel.DataAnnotations.RequiredAttribute, System.ComponentModel.Annotations"
+                        },
+                        "ConstructorArguments": [],
+                        "NamedArguments": []
+                      }
+                    ]
+                  }
+                }
+              ],
+              "Values": [],
+              "BaseType": null
+            }
+          },
+          "Metadata": {
+            "UniqueAssemblyIdentityId": "9a99918d-08a2-434e-a297-41e9001eb6a2"
+          },
+          "Version": 1
+        },
+        "Hash": "Y1kHV6zjgx2T+k1a4F4ldwZhqdzY9I+HEfC/OrV+NO0=",
+        "BundleName": "Agent_content_agent_json_Input"
+      },
+      "EntityAssemblyKey": {
+        "Name": "UiPath.System.Activities.ViewModels.SWEntities.Agent_content_agent_json_Input",
+        "Hash": "WTFrSFY2empneDJUK2sxYTRGNGxkd1pocWR6WTlJK0hFZkMvT3JWK05PMD0",
+        "AssemblyName": "Agent_content_agent_.nRzVW2wE4oK1AHfyW3VrFLl1"
+      }
+    },
+    {
+      "ProviderName": "CustomEntities",
+      "BundleOptions": {
+        "EntitiesBundle": {
+          "Types": {
+            "Agent_content_agent_json_Output": {
+              "Name": "Agent_content_agent_json_Output",
+              "Properties": [
+                {
+                  "Name": "content",
+                  "Type": {
+                    "ClrType": "System.String, System.Private.CoreLib"
+                  },
+                  "Attributes": {
+                    "Values": [
+                      {
+                        "Type": {
+                          "ClrType": "Newtonsoft.Json.JsonPropertyAttribute, Newtonsoft.Json"
+                        },
+                        "ConstructorArguments": [
+                          {
+                            "Value": "\"content\"",
+                            "Type": {
+                              "ClrType": "System.String, System.Private.CoreLib"
+                            }
+                          }
+                        ],
+                        "NamedArguments": []
+                      },
+                      {
+                        "Type": {
+                          "ClrType": "System.ComponentModel.DisplayNameAttribute, System.ComponentModel.Primitives"
+                        },
+                        "ConstructorArguments": [
+                          {
+                            "Value": "\"content\"",
+                            "Type": {
+                              "ClrType": "System.String, System.Private.CoreLib"
+                            }
+                          }
+                        ],
+                        "NamedArguments": []
+                      }
+                    ]
+                  }
+                }
+              ],
+              "Values": [],
+              "BaseType": null
+            }
+          },
+          "Metadata": {
+            "UniqueAssemblyIdentityId": "739fd36b-f005-4942-b11b-9ab01b126a14"
+          },
+          "Version": 1
+        },
+        "Hash": "fL2FCQPS9oaqFYT73PRp/RmdNqkpkE9yIoZJhcRYSzI=",
+        "BundleName": "Agent_content_agent_json_Output"
+      },
+      "EntityAssemblyKey": {
+        "Name": "UiPath.System.Activities.ViewModels.SWEntities.Agent_content_agent_json_Output",
+        "Hash": "ZkwyRkNRUFM5b2FxRllUNzNQUnAvUm1kTnFrcGtFOXlJb1pKaGNSWVN6ST0",
+        "AssemblyName": "Agent_content_agent_.h6OS9vCGiJ1lVrj247qnF91"
+      }
+    }
+  ]
+}

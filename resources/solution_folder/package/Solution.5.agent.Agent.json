@@ -1,0 +1,33 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Solution.5.agent.Agent",
+    "kind": "package",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [],
+    "runtimeDependencies": [],
+    "files": [
+      {
+        "name": "Solution.5.agent.Agent.1.0.0.nupkg",
+        "kind": "Package",
+        "version": "1.0.0",
+        "url": "https://cloud.uipath.com/22198300-f0c1-4713-86e6-9e23f24a2825/b4b53bf9-f82d-40ef-a609-c074819a2ead/orchestrator_/odata/Processes/UiPath.Server.Configuration.OData.DownloadPackage(key=\u0027Solution.5.agent.Agent:1.0.0\u0027)?feedId=9d1604ed-f684-456c-87bd-24f6bb54a278",
+        "key": "Solution.5.agent.Agent_1.0.0"
+      }
+    ],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "fileName": "Solution.5.agent.Agent.1.0.0.nupkg",
+      "fileReference": "Solution.5.agent.Agent_1.0.0",
+      "name": "Solution.5.agent.Agent",
+      "description": null
+    },
+    "locks": [],
+    "key": "Solution.5.agent.Agent:1.0.0"
+  }
+}

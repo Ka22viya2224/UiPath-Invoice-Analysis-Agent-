@@ -1,0 +1,61 @@
+{
+  "docVersion": "1.0.0",
+  "resource": {
+    "name": "Agent",
+    "kind": "process",
+    "type": "agent",
+    "apiVersion": "orchestrator.uipath.com/v1",
+    "isOverridable": true,
+    "dependencies": [
+      {
+        "name": "Solution.5.agent.Agent",
+        "kind": "Package"
+      }
+    ],
+    "runtimeDependencies": [],
+    "files": [],
+    "folders": [
+      {
+        "fullyQualifiedName": "solution_folder"
+      }
+    ],
+    "spec": {
+      "type": "Agent",
+      "agentMemory": false,
+      "targetRuntime": "pythonAgent",
+      "environmentVariables": "",
+      "referencedAssets": null,
+      "isConversational": false,
+      "name": "Agent",
+      "description": null,
+      "package": {
+        "name": "Solution.5.agent.Agent",
+        "key": "Solution.5.agent.Agent:1.0.0"
+      },
+      "packageName": "Solution.5.agent.Agent",
+      "packageVersion": "1.0.0",
+      "entryPointUniqueId": "14cf53c0-1a1e-421e-acf2-e4925b5538bb",
+      "entryPointName": "content/agent.json",
+      "inputArguments": null,
+      "inputArgumentsSchema": null,
+      "outputArgumentsSchema": null,
+      "inputArgumentsSchemaV2": "{\n  \u0022type\u0022: \u0022object\u0022,\n  \u0022required\u0022: [\n    \u0022invoice_file\u0022\n  ],\n  \u0022properties\u0022: {\n    \u0022invoice_file\u0022: {\n      \u0022description\u0022: \u0022invoice_file\u0022,\n      \u0022$ref\u0022: \u0022#/definitions/job-attachment\u0022,\n      \u0022definitions\u0022: {\n        \u0022job-attachment\u0022: {\n          \u0022type\u0022: \u0022object\u0022,\n          \u0022properties\u0022: {\n            \u0022ID\u0022: {\n              \u0022type\u0022: \u0022string\u0022,\n              \u0022description\u0022: \u0022Orchestrator attachment key\u0022\n            },\n            \u0022FullName\u0022: {\n              \u0022type\u0022: \u0022string\u0022,\n              \u0022description\u0022: \u0022File name\u0022\n            },\n            \u0022MimeType\u0022: {\n              \u0022type\u0022: \u0022string\u0022,\n              \u0022description\u0022: \u0022The MIME type of the content, such as \\\u0022application/json\\\u0022 or \\\u0022image/png\\\u0022\u0022\n            },\n            \u0022Metadata\u0022: {\n              \u0022type\u0022: \u0022object\u0022,\n              \u0022description\u0022: \u0022Dictionary\u003Cstring, string\u003E of metadata\u0022,\n              \u0022additionalProperties\u0022: {\n                \u0022type\u0022: \u0022string\u0022\n              }\n            }\n          },\n          \u0022required\u0022: [\n            \u0022ID\u0022\n          ],\n          \u0022x-uipath-resource-kind\u0022: \u0022JobAttachment\u0022\n        }\n      }\n    }\n  },\n  \u0022definitions\u0022: {\n    \u0022job-attachment\u0022: {\n      \u0022type\u0022: \u0022object\u0022,\n      \u0022required\u0022: [\n        \u0022ID\u0022\n      ],\n      \u0022x-uipath-resource-kind\u0022: \u0022JobAttachment\u0022,\n      \u0022properties\u0022: {\n        \u0022ID\u0022: {\n          \u0022type\u0022: \u0022string\u0022,\n          \u0022description\u0022: \u0022Orchestrator attachment key\u0022\n        },\n        \u0022FullName\u0022: {\n          \u0022type\u0022: \u0022string\u0022,\n          \u0022description\u0022: \u0022File name\u0022\n        },\n        \u0022MimeType\u0022: {\n          \u0022type\u0022: \u0022string\u0022,\n          \u0022description\u0022: \u0022The MIME type of the content, such as \\\u0022application/json\\\u0022 or \\\u0022image/png\\\u0022\u0022\n        },\n        \u0022Metadata\u0022: {\n          \u0022type\u0022: \u0022object\u0022,\n          \u0022description\u0022: \u0022Dictionary\u003Cstring, string\u003E of metadata\u0022,\n          \u0022additionalProperties\u0022: {\n            \u0022type\u0022: \u0022string\u0022\n          }\n        }\n      }\n    }\n  }\n}",
+      "outputArgumentsSchemaV2": "{\n  \u0022type\u0022: \u0022object\u0022,\n  \u0022properties\u0022: {\n    \u0022content\u0022: {\n      \u0022type\u0022: \u0022string\u0022,\n      \u0022description\u0022: \u0022Output content\u0022\n    }\n  }\n}",
+      "hiddenForAttendedUser": false,
+      "alwaysRunning": false,
+      "autoStartProcess": false,
+      "targetFrameworkValue": "Portable",
+      "retentionAction": "Delete",
+      "retentionPeriod": 30,
+      "retentionBucketRef": null,
+      "staleRetentionAction": "Delete",
+      "staleRetentionPeriod": 180,
+      "staleRetentionBucketRef": null,
+      "entryPoints": "[{\u0022UniqueId\u0022:\u002214cf53c0-1a1e-421e-acf2-e4925b5538bb\u0022,\u0022Path\u0022:\u0022content/agent.json\u0022,\u0022DisplayName\u0022:null,\u0022InputArguments\u0022:\u0022{\\n  \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n  \\\u0022required\\\u0022: [\\n    \\\u0022invoice_file\\\u0022\\n  ],\\n  \\\u0022properties\\\u0022: {\\n    \\\u0022invoice_file\\\u0022: {\\n      \\\u0022description\\\u0022: \\\u0022invoice_file\\\u0022,\\n      \\\u0022$ref\\\u0022: \\\u0022#/definitions/job-attachment\\\u0022,\\n      \\\u0022definitions\\\u0022: {\\n        \\\u0022job-attachment\\\u0022: {\\n          \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n          \\\u0022properties\\\u0022: {\\n            \\\u0022ID\\\u0022: {\\n              \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n              \\\u0022description\\\u0022: \\\u0022Orchestrator attachment key\\\u0022\\n            },\\n            \\\u0022FullName\\\u0022: {\\n              \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n              \\\u0022description\\\u0022: \\\u0022File name\\\u0022\\n            },\\n            \\\u0022MimeType\\\u0022: {\\n              \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n              \\\u0022description\\\u0022: \\\u0022The MIME type of the content, such as \\\\\\\u0022application/json\\\\\\\u0022 or \\\\\\\u0022image/png\\\\\\\u0022\\\u0022\\n            },\\n            \\\u0022Metadata\\\u0022: {\\n              \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n              \\\u0022description\\\u0022: \\\u0022Dictionary\u003Cstring, string\u003E of metadata\\\u0022,\\n              \\\u0022additionalProperties\\\u0022: {\\n                \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n              }\\n            }\\n          },\\n          \\\u0022required\\\u0022: [\\n            \\\u0022ID\\\u0022\\n          ],\\n          \\\u0022x-uipath-resource-kind\\\u0022: \\\u0022JobAttachment\\\u0022\\n        }\\n      }\\n    }\\n  },\\n  \\\u0022definitions\\\u0022: {\\n    \\\u0022job-attachment\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n      \\\u0022required\\\u0022: [\\n        \\\u0022ID\\\u0022\\n      ],\\n      \\\u0022x-uipath-resource-kind\\\u0022: \\\u0022JobAttachment\\\u0022,\\n      \\\u0022properties\\\u0022: {\\n        \\\u0022ID\\\u0022: {\\n          \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n          \\\u0022description\\\u0022: \\\u0022Orchestrator attachment key\\\u0022\\n        },\\n        \\\u0022FullName\\\u0022: {\\n          \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n          \\\u0022description\\\u0022: \\\u0022File name\\\u0022\\n        },\\n        \\\u0022MimeType\\\u0022: {\\n          \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n          \\\u0022description\\\u0022: \\\u0022The MIME type of the content, such as \\\\\\\u0022application/json\\\\\\\u0022 or \\\\\\\u0022image/png\\\\\\\u0022\\\u0022\\n        },\\n        \\\u0022Metadata\\\u0022: {\\n          \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n          \\\u0022description\\\u0022: \\\u0022Dictionary\u003Cstring, string\u003E of metadata\\\u0022,\\n          \\\u0022additionalProperties\\\u0022: {\\n            \\\u0022type\\\u0022: \\\u0022string\\\u0022\\n          }\\n        }\\n      }\\n    }\\n  }\\n}\u0022,\u0022OutputArguments\u0022:\u0022{\\n  \\\u0022type\\\u0022: \\\u0022object\\\u0022,\\n  \\\u0022properties\\\u0022: {\\n    \\\u0022content\\\u0022: {\\n      \\\u0022type\\\u0022: \\\u0022string\\\u0022,\\n      \\\u0022description\\\u0022: \\\u0022Output content\\\u0022\\n    }\\n  }\\n}\u0022,\u0022Type\u0022:4,\u0022TargetRuntime\u0022:null,\u0022ContentRoot\u0022:null,\u0022DataVariation\u0022:null,\u0022Id\u0022:6620542}]",
+      "connections": null,
+      "tags": []
+    },
+    "locks": [],
+    "key": "8ad572d5-1781-41a3-b1da-2c5fa140f95c"
+  }
+}
